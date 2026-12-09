@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "channel_num": 10,
+  "name": "Mazhar Iqbal",
+  "niche": "DIY Car, Leather & Home Repair",
+  "voice": "Orus",
+  "gender": "Male",
+  "pitch": 0.98,
+  "tempo": 1.06,
+  "studio_eq": true,
+  "color": "&H00FFD700&",
+  "color_name": "Sky Blue",
+  "font_size": 60,
+  "watermark": "@mazhariqbal",
+  "original_audio_volume": 0.16,
+  "voiceover_volume": 1.28,
+  "style": "Read aloud in a confident, practical, friendly male DIY craftsman voice with crisp, engaging YouTube Shorts pace explaining a clever repair:"
+}
